@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>yyyssszzzwww | Portfolio</title>
-  <meta name="description" content="yyyssszzzwwwのポートフォリオ。iOSアプリ、Webサービス、通販サイトの制作実績を掲載しています。">
+  <meta name="description" content="yyyssszzzwwwの制作実績。iOSアプリとWebサイトのポートフォリオ。">
   <meta property="og:title" content="yyyssszzzwww | Portfolio">
-  <meta property="og:description" content="iOSアプリとWebサービスの制作実績。">
+  <meta property="og:description" content="iOSアプリとWebサイトの制作実績。">
   <meta property="og:type" content="website">
   <meta property="og:image" content="images/CoupleCalendarStore.png">
   <link rel="icon" href="images/CoupleCalendarStore.png">
@@ -14,166 +14,99 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header compact-header">
     <a class="brand" href="index.html" aria-label="yyyssszzzwww Portfolio">
       <span class="brand-mark">y</span>
       <span>yyyssszzzwww</span>
     </a>
-    <nav class="nav" aria-label="主要ナビゲーション">
-      <a href="#works">Works</a>
-      <a href="#apps">Apps</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <div class="icon-links" aria-label="連絡先">
+      <a href="mailto:yysszzww@card-chicken.jp" aria-label="メール">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+      </a>
+      <a href="https://x.com/yysszzww" target="_blank" rel="noopener" aria-label="X">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg>
+      </a>
+      <a href="https://www.card-chicken.jp/contact" target="_blank" rel="noopener" aria-label="お問い合わせフォーム">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10l3 3v15H7z"/><path d="M17 3v4h4M10 11h7M10 15h7"/></svg>
+      </a>
+    </div>
   </header>
 
-  <main>
-    <section class="portfolio-hero">
-      <div class="hero-copy">
-        <p class="eyebrow">Portfolio</p>
-        <h1>アプリとWebを、運用まで見据えてつくる。</h1>
-        <p class="lead">yyyssszzzwwwの制作実績をまとめたポートフォリオです。iOSアプリ、コレクション管理アプリ、海外版カード通販サイトを掲載しています。</p>
-        <div class="hero-actions">
-          <a class="primary-button" href="#works">制作実績を見る</a>
-          <a class="secondary-button" href="#contact">連絡する</a>
+  <main class="portfolio-main">
+    <section class="app-intro" aria-label="制作実績">
+      <article class="app-card couple">
+        <div class="app-header">
+          <img src="images/CoupleCalendarStore.png" alt="恋人カレンダー アイコン" class="app-icon">
+          <div class="app-title">恋人カレンダー<br><span>ふたりの予定と思い出を共有</span></div>
         </div>
-      </div>
-      <div class="hero-showcase" aria-label="制作実績のスクリーンショット">
-        <img src="images/CoupleCalendarSlice%201.jpg" alt="恋人カレンダーのスクリーンショット">
-        <img src="images/MegreeSlice%201.jpg" alt="Megreeのスクリーンショット">
-        <div class="site-preview">
-          <span>Card Chicken</span>
-          <strong>海外版ポケモンカード通販サイト</strong>
-          <small>Screenshot coming soon</small>
+        <div class="app-body">
+          <div class="screenshot-rail" aria-label="恋人カレンダー スクリーンショット">
+            <img src="images/CoupleCalendarSlice%201.jpg" alt="恋人カレンダー スクリーンショット1" class="screenshot">
+            <img src="images/CoupleCalendarSlice%202.jpg" alt="恋人カレンダー スクリーンショット2" class="screenshot">
+            <img src="images/CoupleCalendarSlice%203.jpg" alt="恋人カレンダー スクリーンショット3" class="screenshot">
+          </div>
+          <div class="app-text">
+            <p class="desc">
+              カップル向け共有カレンダー<br>
+              記念日・予定・メモを管理<br>
+              iPhone向けアプリ
+            </p>
+            <div class="store-row">
+              <a class="appstore" href="https://apps.apple.com/app/id6760582483" target="_blank" rel="noopener" aria-label="App Storeで恋人カレンダーを見る">
+                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+              </a>
+              <a class="mini-link" href="couple-calendar.html">LP</a>
+            </div>
+          </div>
         </div>
-      </div>
-    </section>
+      </article>
 
-    <section class="works-band" id="works">
-      <div class="section-heading">
-        <p class="eyebrow">Works</p>
-        <h2>制作実績</h2>
-      </div>
+      <article class="app-card megree">
+        <div class="app-header">
+          <img src="images/MegreeStore.png" alt="Megree アイコン" class="app-icon">
+          <div class="app-title">Megree<br><span>コレクション進捗管理</span></div>
+        </div>
+        <div class="app-body">
+          <div class="screenshot-rail" aria-label="Megree スクリーンショット">
+            <img src="images/MegreeSlice%201.jpg" alt="Megree スクリーンショット1" class="screenshot">
+            <img src="images/MegreeSlice%202.jpg" alt="Megree スクリーンショット2" class="screenshot">
+            <img src="images/MegreeSlice%203.jpg" alt="Megree スクリーンショット3" class="screenshot">
+            <img src="images/MegreeSlice%204.jpg" alt="Megree スクリーンショット4" class="screenshot">
+          </div>
+          <div class="app-text">
+            <p class="desc">
+              ポケモンカードのコレクションを整理<br>
+              収集進捗管理や価格比較<br>
+              カドショ巡りサポートアプリ
+            </p>
+            <a class="appstore" href="https://apps.apple.com/jp/app/id6752404863" target="_blank" rel="noopener" aria-label="App StoreでMegreeを見る">
+              <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+            </a>
+          </div>
+        </div>
+      </article>
 
-      <div class="work-grid">
-        <article class="work-card couple">
-          <div class="work-card-head">
-            <img class="app-icon" src="images/CoupleCalendarStore.png" alt="恋人カレンダーのアイコン">
-            <div>
-              <p class="work-type">iOS App</p>
-              <h3>恋人カレンダー</h3>
-            </div>
-          </div>
-          <p>ふたりの予定、記念日、メモ、メッセージをひとつにまとめるカップル向けカレンダーアプリ。</p>
-          <div class="tag-row" aria-label="技術と特徴">
-            <span>SwiftUI</span>
-            <span>Firebase</span>
-            <span>Widget</span>
-          </div>
-          <div class="screenshot-strip" aria-label="恋人カレンダーのスクリーンショット">
-            <img src="images/CoupleCalendarSlice%201.jpg" alt="恋人カレンダーのカレンダー画面">
-            <img src="images/CoupleCalendarSlice%202.jpg" alt="恋人カレンダーの共有画面">
-            <img src="images/CoupleCalendarSlice%203.jpg" alt="恋人カレンダーのメモ画面">
-          </div>
-          <div class="work-actions">
-            <a class="primary-button" href="couple-calendar.html">LPを見る</a>
-            <a class="secondary-button" href="https://apps.apple.com/app/id6760582483" target="_blank" rel="noopener">App Store</a>
-          </div>
-        </article>
-
-        <article class="work-card meegree">
-          <div class="work-card-head">
-            <img class="app-icon" src="images/MegreeStore.png" alt="Megreeのアイコン">
-            <div>
-              <p class="work-type">iOS App</p>
-              <h3>Megree</h3>
-            </div>
-          </div>
-          <p>ポケモンカードのコレクション管理、欲しいカードリスト、ショップ巡りの価格メモを支えるアプリ。</p>
-          <div class="tag-row" aria-label="技術と特徴">
-            <span>iOS</span>
-            <span>Collection</span>
-            <span>Card Shop</span>
-          </div>
-          <div class="screenshot-strip" aria-label="Megreeのスクリーンショット">
-            <img src="images/MegreeSlice%201.jpg" alt="Megreeのスクリーンショット1">
-            <img src="images/MegreeSlice%202.jpg" alt="Megreeのスクリーンショット2">
-            <img src="images/MegreeSlice%203.jpg" alt="Megreeのスクリーンショット3">
-            <img src="images/MegreeSlice%204.jpg" alt="Megreeのスクリーンショット4">
-          </div>
-          <div class="work-actions">
-            <a class="primary-button orange-button" href="https://apps.apple.com/jp/app/megree-%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E7%AE%A1%E7%90%86/id6752404863" target="_blank" rel="noopener">App Store</a>
-          </div>
-        </article>
-
-        <article class="work-card chicken">
-          <div class="work-card-head">
-            <div class="site-icon">CC</div>
-            <div>
-              <p class="work-type">E-commerce</p>
-              <h3>Card Chicken</h3>
-            </div>
-          </div>
-          <p>海外版ポケモンカードを扱う通販サイト。商品販売、情報発信、問い合わせ導線を備えた運用中のECサイト。</p>
-          <div class="tag-row" aria-label="技術と特徴">
-            <span>EC</span>
-            <span>Pokemon Card</span>
-            <span>Operation</span>
-          </div>
-          <div class="wide-placeholder" aria-label="Card Chickenのスクリーンショット準備中">
+      <article class="app-card chicken">
+        <div class="app-header">
+          <div class="site-icon">CC</div>
+          <div class="app-title">Card Chicken<br><span>海外版ポケモンカード通販サイト</span></div>
+        </div>
+        <div class="app-body">
+          <div class="site-screenshot" aria-label="Card Chicken スクリーンショット準備中">
             <span>Card Chicken</span>
-            <strong>Screenshot coming soon</strong>
+            <small>Screenshot coming soon</small>
           </div>
-          <div class="work-actions">
-            <a class="primary-button dark-button" href="https://www.card-chicken.jp/" target="_blank" rel="noopener">サイトを見る</a>
+          <div class="app-text">
+            <p class="desc">
+              海外版ポケモンカード通販<br>
+              商品販売と情報発信<br>
+              運用中のECサイト
+            </p>
+            <a class="mini-link web-link" href="https://www.card-chicken.jp/" target="_blank" rel="noopener">WEB</a>
           </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="apps-band" id="apps">
-      <div class="section-heading">
-        <p class="eyebrow">Apps</p>
-        <h2>iPhoneアプリ</h2>
-        <p>Android版は現在ありません。公開中のアプリはApp Storeから確認できます。</p>
-      </div>
-      <div class="app-list">
-        <a class="app-row couple-row" href="couple-calendar.html">
-          <img src="images/CoupleCalendarStore.png" alt="">
-          <span>恋人カレンダー</span>
-          <small>予定と思い出をふたりで共有</small>
-        </a>
-        <a class="app-row meegree-row" href="https://apps.apple.com/jp/app/megree-%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E7%AE%A1%E7%90%86/id6752404863" target="_blank" rel="noopener">
-          <img src="images/MegreeStore.png" alt="">
-          <span>Megree</span>
-          <small>コレクション管理アプリ</small>
-        </a>
-      </div>
-    </section>
-
-    <section class="contact-band" id="contact">
-      <div class="section-heading">
-        <p class="eyebrow">Contact</p>
-        <h2>連絡先</h2>
-      </div>
-      <div class="contact-links">
-        <a href="mailto:yysszzww@card-chicken.jp">
-          <span>メール</span>
-          <strong>yysszzww@card-chicken.jp</strong>
-        </a>
-        <a href="https://x.com/yysszzww" target="_blank" rel="noopener">
-          <span>開発者X</span>
-          <strong>@yysszzww</strong>
-        </a>
-        <a href="https://www.card-chicken.jp/contact" target="_blank" rel="noopener">
-          <span>お問い合わせフォーム</span>
-          <strong>Card Chicken Contact</strong>
-        </a>
-      </div>
+        </div>
+      </article>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <small>&copy; 2026 yyyssszzzwww</small>
-  </footer>
 </body>
 </html>
