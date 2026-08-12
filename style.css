@@ -2,7 +2,7 @@
   --ink: #171512;
   --muted: #77716b;
   --line: #ebe6df;
-  --paper: #f7f3eb;
+  --paper: #ffffff;
   --surface: #ffffff;
   --couple: #e64b86;
   --megree: #f97316;
@@ -223,26 +223,14 @@ a {
 }
 
 .site-screenshot {
-  display: grid;
-  align-content: end;
   width: 100%;
+  height: calc((31vw - 24px) * 2778 / 1284);
+  max-height: 335px;
   min-height: 260px;
-  padding: 18px;
-  color: #fff;
-  background:
-    linear-gradient(rgba(0, 0, 0, 0.14), rgba(0, 0, 0, 0.48)),
-    linear-gradient(135deg, #2c0808 0%, #7e1014 52%, #d71920 100%);
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid #eee;
   border-radius: 10px;
-}
-
-.site-screenshot span {
-  font-size: 18px;
-  font-weight: 800;
-}
-
-.site-screenshot small {
-  color: rgba(255, 255, 255, 0.72);
-  font-weight: 700;
 }
 
 .mini-link {
@@ -493,7 +481,8 @@ h3 {
   }
 
   .site-screenshot {
-    min-height: 220px;
+    height: calc((38vw - 20px) * 2778 / 1284);
+    max-height: 360px;
   }
 
   .features {
