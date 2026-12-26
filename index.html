@@ -3,91 +3,131 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>よしざわ | Portfolio</title>
-  <meta name="description" content="よしざわの制作実績。iOSアプリとWebサイトのポートフォリオ。">
-  <meta property="og:title" content="よしざわ | Portfolio">
-  <meta property="og:description" content="iOSアプリとWebサイトの制作実績。">
+  <title>よしざわ | アプリとWebサイト</title>
+  <meta name="description" content="よしざわの制作実績。カップルカレンダー、カップルウィッシュリスト、Megree、Card Chicken。">
+  <link rel="canonical" href="https://yysszzww.github.io/">
+  <link rel="alternate" hreflang="ja" href="https://yysszzww.github.io/">
+  <link rel="alternate" hreflang="en" href="https://yysszzww.github.io/en/">
+  <meta property="og:title" content="よしざわ | アプリとWebサイト">
+  <meta property="og:description" content="よしざわの制作実績。カップルカレンダー、カップルウィッシュリスト、Megree、Card Chicken。">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="images/yysszzwwIcon.webp">
+  <meta property="og:url" content="https://yysszzww.github.io/">
+  <meta property="og:image" content="https://yysszzww.github.io/images/yysszzwwIcon.webp">
   <link rel="icon" href="images/yysszzwwIcon.webp">
   <link rel="apple-touch-icon" href="images/yysszzwwIcon.webp">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header compact-header">
-    <a class="brand" href="index.html" aria-label="よしざわ Portfolio">
-      <img class="brand-icon" src="images/yysszzwwIcon.webp" alt="">
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/yysszzwwIcon.webp" alt="" width="34" height="34">
       <span>よしざわ</span>
     </a>
-    <div class="icon-links" aria-label="連絡先">
-      <a href="mailto:yyyssszzzwww@gmail.com" aria-label="メール">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
-      </a>
-      <a href="https://x.com/Card_Chicken" target="_blank" rel="noopener" aria-label="X">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg>
-      </a>
-      <a href="https://www.card-chicken.jp/contact" target="_blank" rel="noopener" aria-label="お問い合わせフォーム">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H7l-4 2 1.6-4.6A8 8 0 1 1 21 12Z"/><path d="M8 11h8M8 15h5"/></svg>
-      </a>
-    </div>
+    <nav aria-label="メインメニュー">
+      <a href="index.html#apps">アプリ</a>
+      <a href="contact/index.html">お問い合わせ</a>
+      <a class="lang" href="en/index.html" lang="en" hreflang="en">English</a>
+    </nav>
   </header>
 
-  <main class="portfolio-main">
-    <section class="app-intro" aria-label="制作実績">
-      <article class="app-card chicken">
-        <div class="app-header">
-          <img src="images/cclogo.webp" alt="Card Chicken ロゴ" class="app-icon logo-icon">
-          <div class="app-meta">
-            <div class="app-title"><a href="https://www.card-chicken.jp/" target="_blank" rel="noopener">Card Chicken</a><br><span>海外版ポケモンカード通販サイト</span></div>
-            <p class="release-date">2024.3.3</p>
+  <main class="wide">
+    <section class="intro">
+      <h1>よしざわの制作実績</h1>
+      <p>アプリとWebサイトを個人で作っています。</p>
+    </section>
+    <section class="cards" id="apps" aria-label="制作実績">
+      <article class="card couple">
+        <div class="card-head">
+          <img class="icon" src="images/CoupleCalendarStore.webp" alt="">
+          <div>
+            <h2><a href="couple-calendar/index.html">カップルカレンダー</a></h2>
+            <p class="sub">カップル向け共有カレンダー</p>
+            <p class="date">2026.3.20</p>
           </div>
         </div>
-        <div class="app-body">
-          <img src="images/CardChickenSlice%201.webp" alt="Card Chicken スクリーンショット" class="site-screenshot">
+        <p>ふたりの予定、記念日、メモ、メッセージをひとつのカレンダーで共有できます。Android版は準備中です。</p>
+        <div class="shots" tabindex="0" role="group" aria-label="スクリーンショット"><img src="images/CoupleCalendar-ja-1.jpg" alt="カップルカレンダーの画面1" loading="lazy"><img src="images/CoupleCalendar-ja-2.jpg" alt="カップルカレンダーの画面2" loading="lazy"><img src="images/CoupleCalendar-ja-3.jpg" alt="カップルカレンダーの画面3" loading="lazy"></div>
+        <div class="card-foot">
+          <a class="appstore" href="https://apps.apple.com/app/id6760582483" aria-label="App Storeでカップルカレンダーを見る"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="" width="120" height="40"></a>
+          <ul class="links"><li><a href="couple-calendar/index.html">アプリ紹介</a></li><li><a href="couple-calendar/privacy/index.html">プライバシーポリシー</a></li><li><a href="couple-calendar/terms/index.html">利用規約</a></li><li><a href="couple-calendar/delete-account/index.html">アカウント削除</a></li></ul>
         </div>
       </article>
-
-      <article class="app-card couple">
-        <div class="app-header">
-          <img src="images/CoupleCalendarStore.webp" alt="カップルカレンダー アイコン" class="app-icon">
-          <div class="app-meta">
-            <div class="app-title"><a href="couple-calendar/index.html">カップルカレンダー</a><br><span>カップル向け共有カレンダー</span></div>
-            <p class="release-date">2026.3.20</p>
+      <article class="card wishlist">
+        <div class="card-head">
+          <img class="icon" src="images/CoupleWishlistStore.png" alt="">
+          <div>
+            <h2><a href="https://apps.apple.com/app/id6830973581">カップルウィッシュリスト</a></h2>
+            <p class="sub">行きたい場所をマップで共有</p>
+            <p class="date">2026.11.26</p>
           </div>
-          <a class="appstore appstore-inline" href="https://apps.apple.com/app/id6760582483" target="_blank" rel="noopener" aria-label="App Storeでカップルカレンダーを見る">
-            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
-          </a>
         </div>
-        <div class="app-body">
-          <div class="screenshot-rail" aria-label="カップルカレンダー スクリーンショット">
-            <img src="images/CoupleCalendarSlice%201.webp" alt="カップルカレンダー スクリーンショット1" class="screenshot">
-            <img src="images/CoupleCalendarSlice%202.webp" alt="カップルカレンダー スクリーンショット2" class="screenshot">
-            <img src="images/CoupleCalendarSlice%203.webp" alt="カップルカレンダー スクリーンショット3" class="screenshot">
-          </div>
+        <p>SNSの投稿やWebサイト、行きたい場所をふたりで保存して、マップで確認できます。</p>
+        <div class="shots" tabindex="0" role="group" aria-label="スクリーンショット"><img src="images/CoupleWishlist-ja-1.webp" alt="カップルウィッシュリストの画面1" loading="lazy"><img src="images/CoupleWishlist-ja-2.webp" alt="カップルウィッシュリストの画面2" loading="lazy"><img src="images/CoupleWishlist-ja-3.webp" alt="カップルウィッシュリストの画面3" loading="lazy"></div>
+        <div class="card-foot">
+          <a class="appstore" href="https://apps.apple.com/app/id6830973581" aria-label="App Storeでカップルウィッシュリストを見る"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="" width="120" height="40"></a>
+          <ul class="links"><li><a href="couple-wishlist/privacy/index.html">プライバシーポリシー</a></li><li><a href="couple-wishlist/terms/index.html">利用規約</a></li></ul>
         </div>
       </article>
-
-      <article class="app-card megree">
-        <div class="app-header">
-          <img src="images/MegreeStore.webp" alt="Megree アイコン" class="app-icon">
-          <div class="app-meta">
-            <div class="app-title">Megree<br><span>ポケカコレクション進捗管理</span></div>
-            <p class="release-date">2025.9.11</p>
-          </div>
-          <a class="appstore appstore-inline" href="https://apps.apple.com/jp/app/id6752404863" target="_blank" rel="noopener" aria-label="App StoreでMegreeを見る">
-            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
-          </a>
-        </div>
-        <div class="app-body">
-          <div class="screenshot-rail" aria-label="Megree スクリーンショット">
-            <img src="images/MegreeSlice%201.webp" alt="Megree スクリーンショット1" class="screenshot">
-            <img src="images/MegreeSlice%202.webp" alt="Megree スクリーンショット2" class="screenshot">
-            <img src="images/MegreeSlice%203.webp" alt="Megree スクリーンショット3" class="screenshot">
-            <img src="images/MegreeSlice%204.webp" alt="Megree スクリーンショット4" class="screenshot">
+      <article class="card megree">
+        <div class="card-head">
+          <img class="icon" src="images/MegreeStore.webp" alt="">
+          <div>
+            <h2><a href="https://apps.apple.com/app/id6752404863">Megree</a></h2>
+            <p class="sub">ポケモンカードのコレクション管理</p>
+            <p class="date">2025.9.11</p>
           </div>
         </div>
+        <p>欲しいカードをリストにして、チェックを付けるだけで集まり具合が分かります。</p>
+        <div class="shots" tabindex="0" role="group" aria-label="スクリーンショット"><img src="images/MegreeSlice%201.webp" alt="Megreeの画面1" loading="lazy"><img src="images/MegreeSlice%202.webp" alt="Megreeの画面2" loading="lazy"><img src="images/MegreeSlice%203.webp" alt="Megreeの画面3" loading="lazy"><img src="images/MegreeSlice%204.webp" alt="Megreeの画面4" loading="lazy"></div>
+        <div class="card-foot">
+          <a class="appstore" href="https://apps.apple.com/app/id6752404863" aria-label="App StoreでMegreeを見る"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="" width="120" height="40"></a>
+          <ul class="links"><li><a href="https://www.card-chicken.jp/page/megree-privacy">プライバシーポリシー</a></li></ul>
+        </div>
+      </article>
+      <article class="card chicken">
+        <div class="card-head">
+          <img class="logo" src="images/cclogo.webp" alt="">
+          <div>
+            <h2><a href="https://www.card-chicken.jp/">Card Chicken</a></h2>
+            <p class="sub">海外版ポケモンカード通販サイト</p>
+            <p class="date">2024.3.3</p>
+          </div>
+        </div>
+        <p>海外版のポケモンカードを専門に扱う通販サイトです。</p>
+        <img class="site-shot" src="images/CardChickenSlice%201.webp" alt="Card Chickenのトップページ" loading="lazy">
       </article>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <nav class="footer-inner" aria-label="全ページ">
+      <div>
+        <h2>カップルカレンダー</h2>
+        <ul>
+          <li><a href="couple-calendar/index.html">アプリ紹介</a></li>
+          <li><a href="couple-calendar/privacy/index.html">プライバシーポリシー</a></li>
+          <li><a href="couple-calendar/terms/index.html">利用規約</a></li>
+          <li><a href="couple-calendar/delete-account/index.html">アカウント削除</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>カップルウィッシュリスト</h2>
+        <ul>
+          <li><a href="couple-wishlist/privacy/index.html">プライバシーポリシー</a></li>
+          <li><a href="couple-wishlist/terms/index.html">利用規約</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>その他</h2>
+        <ul>
+          <li><a href="index.html" aria-current="page">ホーム</a></li>
+          <li><a href="contact/index.html">お問い合わせ</a></li>
+          <li><a href="links/index.html">リンク集</a></li>
+          <li><a href="https://x.com/yysszzww">X</a></li>
+        </ul>
+      </div>
+    </nav>
+    <small>&copy; 2026 yysszzww</small>
+  </footer>
 </body>
 </html>
