@@ -23,7 +23,7 @@ body {
 
 body.couple, .card.couple { --accent: var(--couple); }
 body.wishlist, .card.wishlist { --accent: var(--wishlist); }
-.card.megree { --accent: var(--megree); }
+body.megree, .card.megree { --accent: var(--megree); }
 .card.chicken { --accent: var(--chicken); }
 
 img { display: block; max-width: 100%; }
