@@ -5,14 +5,12 @@
   --paper: #fff;
   --accent: #171512;
   --couple: #e64b86;
-  --wishlist: #5fb233;
+  --wishlist: #8cc81e;
   --megree: #f97316;
   --chicken: #d71920;
 }
 
 * { box-sizing: border-box; }
-
-html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
